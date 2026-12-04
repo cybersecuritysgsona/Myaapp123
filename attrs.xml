@@ -1,0 +1,15 @@
+<resources>
+    <declare-styleable name="InputField">
+        <attr name="fieldLabel" format="string" />
+        <attr name="fieldHint" format="string" />
+        <attr name="fieldIcon" format="reference" />
+        <attr name="fieldTrailing" format="reference" />
+        <attr name="fieldKind" format="enum">
+            <enum name="text" value="0" />
+            <enum name="number" value="1" />
+            <enum name="name" value="2" />
+        </attr>
+        <attr name="fieldMaxLen" format="integer" />
+        <attr name="fieldAllowed" format="string" />
+    </declare-styleable>
+</resources>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <com.showcase.ShowcaseHeader android:id="@+id/header" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+
+            <FrameLayout android:id="@+id/cardHolder" android:layout_width="match_parent" android:layout_height="190dp"
+                android:elevation="8dp">
+                <FrameLayout android:id="@+id/cardFront" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <View android:layout_width="190dp" android:layout_height="190dp" android:layout_gravity="top|end"
+                        android:layout_marginEnd="-50dp" android:layout_marginTop="-60dp" android:background="@drawable/bg_oval_deco" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                        android:orientation="vertical" android:padding="20dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                            <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_card" />
+                            <TextView android:id="@+id/tvBrand" android:layout_width="0dp" android:layout_height="wrap_content"
+                                android:layout_weight="1" android:layout_marginStart="8dp" android:textColor="#FFFFFF"
+                                android:textSize="13sp" android:letterSpacing="0.15" />
+                            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_contactless" />
+                        </LinearLayout>
+                        <View android:layout_width="46dp" android:layout_height="34dp" android:layout_marginTop="14dp"
+                            android:background="@drawable/bg_chip_gold" />
+                        <TextView android:id="@+id/tvNum" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp" android:textColor="#FFFFFF" android:textSize="19sp"
+                            android:letterSpacing="0.08" android:fontFamily="sans-serif-medium" />
+                        <Space android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="bottom">
+                            <TextView android:id="@+id/tvLabel" android:layout_width="0dp" android:layout_height="wrap_content"
+                                android:layout_weight="1" android:textColor="#FFFFFF" android:textSize="15sp"
+                                android:maxLines="1" android:ellipsize="end" />
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="end">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                    android:text="DEMO DATE" android:textColor="#CCFFFFFF" android:textSize="9sp" />
+                                <TextView android:id="@+id/tvExp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                    android:textColor="#FFFFFF" android:textSize="14sp" android:fontFamily="sans-serif-medium" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </FrameLayout>
+                <LinearLayout android:id="@+id/cardBack" android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:orientation="vertical" android:visibility="gone">
+                    <View android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="24dp" android:background="#CC000000" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="20dp"
+                        android:gravity="center_vertical" android:padding="10dp" android:background="#F2FFFFFF">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="CVV (demo)" android:textColor="#4B5A78" android:textSize="12sp" />
+                        <TextView android:id="@+id/tvCvv" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="•••" android:textColor="#0F1E3D" android:textSize="18sp" android:letterSpacing="0.2" />
+                    </LinearLayout>
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:gravity="center" android:text="DEMO ONLY • NOT A REAL CARD"
+                        android:textColor="#CCFFFFFF" android:textSize="10sp" android:letterSpacing="0.1" />
+                </LinearLayout>
+            </FrameLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:orientation="vertical" android:padding="16dp"
+                android:background="@drawable/bg_card_white">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:id="@+id/chip0" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1"
+                        android:layout_marginEnd="6dp" android:gravity="center" android:text="Platinum" android:textSize="13sp" android:clickable="true" android:focusable="true" />
+                    <TextView android:id="@+id/chip1" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1"
+                        android:layout_marginEnd="6dp" android:gravity="center" android:text="Royal Navy" android:textSize="13sp" android:clickable="true" android:focusable="true" />
+                    <TextView android:id="@+id/chip2" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1"
+                        android:gravity="center" android:text="Crimson Red" android:textSize="13sp" android:clickable="true" android:focusable="true" />
+                </LinearLayout>
+                <com.showcase.InputField android:id="@+id/fNumber" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    app:fieldLabel="Demo Reference Number" app:fieldHint="Enter 4-16 fictional digits" app:fieldKind="number" app:fieldMaxLen="16" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                    <TextView android:id="@+id/btnDelete" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1"
+                        android:layout_marginEnd="6dp" android:gravity="center" android:text="Delete" android:textColor="#1D4ED8" android:textSize="13sp"
+                        android:background="@drawable/bg_btn_soft" android:drawableStart="@drawable/ic_backspace" android:drawableTint="#1D4ED8"
+                        android:drawablePadding="6dp" android:paddingStart="14dp" android:paddingEnd="14dp" android:clickable="true" android:focusable="true" />
+                    <TextView android:id="@+id/btnClear" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1"
+                        android:layout_marginEnd="6dp" android:gravity="center" android:text="Clear" android:textColor="#1D4ED8" android:textSize="13sp"
+                        android:background="@drawable/bg_btn_soft" android:drawableStart="@drawable/ic_clear_all" android:drawableTint="#1D4ED8"
+                        android:drawablePadding="6dp" android:paddingStart="14dp" android:paddingEnd="14dp" android:clickable="true" android:focusable="true" />
+                    <TextView android:id="@+id/btnFlip" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1"
+                        android:gravity="center" android:text="3D Flip" android:textColor="#1D4ED8" android:textSize="13sp"
+                        android:background="@drawable/bg_btn_soft" android:drawableStart="@drawable/ic_refresh" android:drawableTint="#1D4ED8"
+                        android:drawablePadding="6dp" android:paddingStart="14dp" android:paddingEnd="14dp" android:clickable="true" android:focusable="true" />
+                </LinearLayout>
+                <com.showcase.InputField android:id="@+id/fLabel" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    app:fieldLabel="Card Display Label" app:fieldHint="Card label" app:fieldIcon="@drawable/ic_label" app:fieldKind="name" app:fieldMaxLen="24" />
+                <com.showcase.InputField android:id="@+id/fDate" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    app:fieldLabel="Demonstration Date" app:fieldHint="MM/YYYY or pick date" app:fieldIcon="@drawable/ic_calendar"
+                    app:fieldTrailing="@drawable/ic_calendar" app:fieldAllowed="0123456789/" app:fieldMaxLen="10" />
+                <include android:id="@+id/btnContinue" layout="@layout/btn_primary"
+                    android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="20dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

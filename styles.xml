@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Showcase" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#1D4ED8</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#C62828</item>
+        <item name="android:statusBarColor">#0B2A6B</item>
+        <item name="android:navigationBarColor">#F4F7FC</item>
+        <item name="android:windowBackground">#F4F7FC</item>
+    </style>
+</resources>

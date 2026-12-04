@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <com.showcase.ShowcaseHeader android:id="@+id/header" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="18dp" android:background="@drawable/bg_card_white">
+                <com.showcase.InputField android:id="@+id/fName" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    app:fieldLabel="Full Name" app:fieldHint="Enter sample full name" app:fieldIcon="@drawable/ic_person" app:fieldKind="name" />
+                <com.showcase.InputField android:id="@+id/fMobile" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    app:fieldLabel="Mobile Number" app:fieldHint="10-digit sample number" app:fieldIcon="@drawable/ic_phone" app:fieldKind="number" app:fieldMaxLen="10" />
+                <com.showcase.InputField android:id="@+id/fCif" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    app:fieldLabel="CIF / Customer ID" app:fieldHint="e.g. CIF-4092" app:fieldIcon="@drawable/ic_id" app:fieldKind="text" />
+                <com.showcase.InputField android:id="@+id/fDob" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    app:fieldLabel="Date of Birth" app:fieldHint="DD/MM/YYYY (Optional)" app:fieldIcon="@drawable/ic_calendar"
+                    app:fieldTrailing="@drawable/ic_calendar" app:fieldAllowed="0123456789/" app:fieldMaxLen="10" />
+                <include android:id="@+id/btnContinue" layout="@layout/btn_primary"
+                    android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="22dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
