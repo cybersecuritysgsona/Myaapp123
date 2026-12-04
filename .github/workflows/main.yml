@@ -10,21 +10,28 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      
       - uses: actions/setup-java@v4
         with:
           java-version: '17'
           distribution: 'temurin'
-      - uses: android-actions/setup-android@v3
-      - name: Build
+          
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v3
+        
+      - name: Build APK
         run: |
-          if [ -f CentralUIShowcase/gradlew ]; then
+          find . -name gradlew
+          if [ -f "./CentralUIShowcase/gradlew" ]; then
             cd CentralUIShowcase
             chmod +x gradlew
             ./gradlew assembleDebug
           else
-            echo "Project not found"
+            echo "No gradlew found"
+            ls -R
           fi
+          
       - uses: actions/upload-artifact@v4
         with:
           name: apk
-          path: '**/*-debug.apk'
+          path: '**/*debug*.apk'
